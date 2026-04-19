@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ruturaj | Professional Portfolio</title>
+  <meta
+    name="description"
+    content="Professional portfolio for Your Name showcasing projects, experience, skills, and contact information."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Go to top">
+        <span class="brand-mark">RS</span>
+        <span class="brand-text">Ruturaj Shinde</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+          Menu
+        </button>
+        <ul id="nav-links" class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="hero-copy">
+          <p class="eyebrow">Available for full-time roles and freelance work</p>
+          <h1>Designing and building digital products that feel sharp, useful, and credible.</h1>
+          <p class="hero-text">
+            I'm a frontend-focused developer with a strong eye for product polish, performance,
+            and clean user experiences. I turn ideas into professional websites and web apps.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View Projects</a>
+            <a class="button button-secondary" href="#contact">Let's Talk</a>
+          </div>
+          <ul class="hero-stats" aria-label="Portfolio highlights">
+            <li>
+              <strong>3+</strong>
+              <span>Years Building for Web</span>
+            </li>
+            <li>
+              <strong>12</strong>
+              <span>Selected Projects</span>
+            </li>
+            <li>
+              <strong>100%</strong>
+              <span>Focus on Usability</span>
+            </li>
+          </ul>
+        </div>
+        <aside class="hero-card" aria-label="Professional summary card">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            Open to opportunities
+          </div>
+          <h2>Frontend Developer</h2>
+          <p>
+            Based in India, working globally. I care about clear UX, scalable CSS, and interfaces
+            that leave a strong first impression.
+          </p>
+          <div class="hero-card-grid">
+            <div>
+              <span>Primary Stack</span>
+              <strong>HTML, CSS, JavaScript</strong>
+            </div>
+            <div>
+              <span>Strengths</span>
+              <strong>UI, responsiveness, performance</strong>
+            </div>
+            <div>
+              <span>Email</span>
+              <strong>ruturajshinde.com</strong>
+            </div>
+            <div>
+              <span>Location</span>
+              <strong>Pune, India</strong>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2>Professional, reliable, and focused on results.</h2>
+        </div>
+        <div class="about-grid">
+          <article class="panel">
+            <p>
+              I build clean, conversion-friendly interfaces for personal brands, startups, and
+              growing businesses. My work combines practical development skills with a strong
+              design sensibility, so the final product feels both modern and trustworthy.
+            </p>
+          </article>
+          <article class="panel">
+            <h3>What I bring</h3>
+            <ul class="check-list">
+              <li>Responsive layouts that work across desktop, tablet, and mobile</li>
+              <li>Reusable sections and tidy code for easier future updates</li>
+              <li>Thoughtful interactions that improve feel without slowing the page</li>
+              <li>Strong attention to visual hierarchy and clarity</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section-heading section-row">
+          <div>
+            <p class="eyebrow">Projects</p>
+            <h2>Selected work that balances style and substance.</h2>
+          </div>
+          <div class="filters" aria-label="Project filters">
+            <button class="filter-button is-active" data-filter="all" type="button">All</button>
+            <button class="filter-button" data-filter="web" type="button">Web</button>
+            <button class="filter-button" data-filter="ui" type="button">UI</button>
+            <button class="filter-button" data-filter="branding" type="button">Branding</button>
+          </div>
+        </div>
+        <div class="project-grid">
+          <article class="project-card" data-category="web">
+            <div class="project-visual gradient-one"></div>
+            <div class="project-content">
+              <p class="project-tag">Web Platform</p>
+              <h3>Agency Landing Experience</h3>
+              <p>
+                A conversion-focused marketing site with custom sections, strong storytelling, and
+                polished responsive behavior.
+              </p>
+              <a href="#contact">Discuss a similar build</a>
+            </div>
+          </article>
+          <article class="project-card" data-category="ui">
+            <div class="project-visual gradient-two"></div>
+            <div class="project-content">
+              <p class="project-tag">UI System</p>
+              <h3>Dashboard Interface Concept</h3>
+              <p>
+                A clean analytics UI designed for speed, readability, and confident decision-making.
+              </p>
+              <a href="#contact">Request case study</a>
+            </div>
+          </article>
+          <article class="project-card" data-category="branding">
+            <div class="project-visual gradient-three"></div>
+            <div class="project-content">
+              <p class="project-tag">Personal Brand</p>
+              <h3>Consultant Portfolio Refresh</h3>
+              <p>
+                A premium portfolio layout built to strengthen trust, highlight expertise, and
+                improve lead quality.
+              </p>
+              <a href="#contact">Start your portfolio</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2>A concise timeline of what I do best.</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item panel">
+            <span class="timeline-year">2024 - Present</span>
+            <h3>Frontend Developer</h3>
+            <p class="timeline-subtitle">Freelance / Contract</p>
+            <p>
+              Building portfolio sites, business landing pages, and lightweight product interfaces
+              with a focus on modern presentation and maintainable code.
+            </p>
+          </article>
+          <article class="timeline-item panel">
+            <span class="timeline-year">2022 - 2024</span>
+            <h3>Web Designer & Developer</h3>
+            <p class="timeline-subtitle">Independent Projects</p>
+            <p>
+              Delivered custom websites from concept to launch, including layout design, component
+              styling, and interactive enhancements in vanilla JavaScript.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2>Tools and strengths I use to ship confidently.</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-chip">HTML5</div>
+          <div class="skill-chip">CSS3</div>
+          <div class="skill-chip">JavaScript</div>
+          <div class="skill-chip">Responsive Design</div>
+          <div class="skill-chip">UI Design</div>
+          <div class="skill-chip">Landing Pages</div>
+          <div class="skill-chip">Performance Basics</div>
+          <div class="skill-chip">Git & GitHub</div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div class="contact-panel">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2>Let's build something professional together.</h2>
+            <p>
+              If you want a portfolio, landing page, or business website that looks credible and
+              feels modern, I'd be happy to help.
+            </p>
+          </div>
+          <div class="contact-links">
+            <a href="mailto:you@example.com">you@example.com</a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
